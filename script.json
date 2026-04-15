@@ -1,0 +1,27 @@
+{
+  "intentInputTypes": [],
+  "localizedNames": {
+    "zh": "增值税专票抵扣明细表",
+    "en": "VAT Invoice Deduction Widget"
+  },
+  "color": "#2F80ED",
+  "contributors": [],
+  "description": "VAT special invoice deduction details form with compact table layout and widget summary.",
+  "icon": "tablecells",
+  "author": {
+    "name": "Minis",
+    "email": "minis@local.invalid",
+    "homepage": "https://scripting.fun"
+  },
+  "version": "1.0.4",
+  "remoteResource": {
+    "url": "https://tmpfiles.org/dl/33718572/scripting-vat-widget-v5.zip",
+    "autoUpdateInterval": null
+  },
+  "runInApp": false,
+  "localizedDescriptions": {
+    "zh": "紧凑表格版：去掉票号，先填价税合计，再填税率，支持 1=1%、13=13%。",
+    "en": "Compact table layout with amount-first input and intuitive tax rate parsing."
+  },
+  "name": "vat-special-invoice-deduction-widget"
+}
